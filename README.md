@@ -32,5 +32,5 @@ python main.py
 ```
 
 ---
-![HAB-01 Simulator - Dashboard](assets/pantalla_de_inicio.png)
-![HAB-01 Simulator - Game Over](assets/pantalla_principal.png)
+![HAB-01 Simulator - Dashboard](assets/pantalla_de_inicio.png.png)
+![HAB-01 Simulator - Game Over](assets/pantalla_principal.png.png)
