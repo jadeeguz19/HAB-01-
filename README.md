@@ -32,5 +32,3 @@ python main.py
 ```
 
 ---
-
-## 🗂️ Estructura del proyecto
